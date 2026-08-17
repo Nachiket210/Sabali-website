@@ -10,7 +10,7 @@ import crowd1 from "@/assets/crowd-1.jpeg";
 import crowd2 from "@/assets/crowd-2.jpeg";
 import duo from "@/assets/duo2.jpg.asset.json";
 import stageBw from "@/assets/stage-bw-v2.jpg.asset.json";
-import heroBand from "@/assets/1.jpeg.asset.json";
+import heroBand from "@/assets/1.jpeg";
 import shubham from "@/assets/shubham.jpeg.asset.json";
 import sachi from "@/assets/sachi.jpg.asset.json";
 import tej from "@/assets/tej.jpg.asset.json";
@@ -41,7 +41,7 @@ export const photos = {
   crowd2: crowd2.url,
   duo: duo.url,
   stageBw: stageBw.url,
-  heroBand: heroBand.url,
+  heroBand: heroBand,
   shubham: shubham.url,
   sachi: sachi.url,
   tej: tej.url,

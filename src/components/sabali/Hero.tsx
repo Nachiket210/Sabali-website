@@ -8,7 +8,7 @@ export function Hero() {
     <section id="home" className="grain relative min-h-[100svh] overflow-hidden">
       <div ref={ref} className="absolute inset-0 z-0">
         <img
-          src="./src/assets/1.jpeg"
+          src={photos.heroBand}
           alt="Sabali — the five-piece band in black, studio portrait"
           width={1920}
           height={1536}
