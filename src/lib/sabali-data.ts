@@ -125,11 +125,11 @@ export const milestones = [
 ];
 
 export const members = [
-  { role: "Vocals", line: "Front of stage. Bollywood range, hip hop delivery.", image: shubham1 },
-  { role: "Rap / MC", line: "The lyrical engine of the fusion sound.", image: captive1 },
-  { role: "Guitar", line: "Cinematic textures and the hooks people hum home.", image: anupam1 },
-  { role: "Bass", line: "The low end that turns a room into a dance floor.", image: sachi1 },
-  { role: "Drums", line: "Live percussion driving every drop.", image: tej1 },
+  { role: "Shubham (Vocals)", line: "A powerhouse diva with a versatile vocal range, magnetic stage presence and the kind of energy that turns every Sabali show into a spectacle.", image: shubham1 },
+  { role: "Captive (Emcee/Rap)", line: "Brings raw hip-hop energy, magnetic stage presence and a distinctive edge to every performance.", image: captive1 },
+  { role: "Anupam Kamat (Guitarist)", line: "A precision-driven guitarist with a mind like a machine and a soul full of emotion. Calm, calculated and effortlessly composed, he turns every note into intention", image: anupam1 },
+  { role: "Shachi Ajgaonkar (Bass Rani)", line: "A groove machine with a bold stage presence, raw energy and a bass sound that gives every Sabali performance its irresistible low-end pulse.", image: sachi1 },
+  { role: "Tejendra Badbade (Drummer)", line: "A powerhouse behind the kit, TEJ brings explosive grooves, razor-sharp precision and an infectious stage energy that turns every beat into a statement. ", image: tej1 },
 ];
 
 export const testimonials = [
