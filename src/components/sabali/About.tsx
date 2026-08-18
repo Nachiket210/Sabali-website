@@ -35,20 +35,26 @@ export function About() {
             </Reveal>
           </div>
 
-          <div ref={ref} className="lg:col-span-6 lg:col-start-7">
-            <Reveal>
-              <div className="overflow-hidden">
-                <img
-                  src={photos.heroBand}
-                  alt="Sabali — The Band group portrait in black and white"
-                  loading="lazy"
-                  className="w-full object-cover"
-                  style={{ transform: `translateY(${offset * 8}px)` }}
-                />
-              </div>
-              <p className="eyebrow mt-5">Sabali — The Band</p>
-            </Reveal>
-          </div>
+<div
+  ref={ref}
+  className="lg:col-span-6 lg:col-start-7"
+>
+  <Reveal>
+    <div className="relative h-[420px] w-full overflow-hidden md:h-[600px] lg:h-auto">
+      <img
+        src={photos.heroBand}
+        alt="Sabali — The Band group portrait in black and white"
+        loading="lazy"
+        className="h-full w-full object-cover object-center"
+        style={{
+          transform: `translateY(${offset * 2}px)`,
+        }}
+      />
+    </div>
+
+    <p className="eyebrow mt-5">Sabali — The Band</p>
+  </Reveal>
+</div>
         </div>
 
         <div className="mt-28 grid gap-14 border-t border-border pt-14 md:grid-cols-3">
@@ -74,21 +80,35 @@ export function About() {
         </div>
       </div>
 
-      <div className="mt-28 overflow-hidden border-y border-border py-6">
-        <div className="marquee-track flex w-max gap-14 whitespace-nowrap">
-          {Array.from({ length: 2 }).map((_, r) => (
-            <div key={r} className="flex gap-14">
-              {["Weddings", "Corporate", "Festivals", "Colleges", "Concerts", "Private Events"].map(
-                (w) => (
-                  <span key={w} className="display text-5xl text-[#FFFEAF] md:text-7xl">
-                    {w} <span className="text-foreground/25">✳</span>
-                  </span>
-                ),
-              )}
-            </div>
-          ))}
-        </div>
+<div className="mt-20 overflow-hidden border-y border-border py-5 md:mt-28 md:py-6">
+  <div className="marquee-track flex w-max whitespace-nowrap">
+    {Array.from({ length: 2 }).map((_, r) => (
+      <div key={r} className="flex items-center gap-8 pr-8 md:gap-14 md:pr-14">
+        {[
+          "Weddings",
+          "Corporate",
+          "Festivals",
+          "Colleges",
+          "Concerts",
+          "Private Events",
+        ].map((w) => (
+          <span
+            key={w}
+            className="display text-4xl leading-none text-[#FFFEAF] sm:text-5xl md:text-7xl"
+          >
+            {w}
+            <span
+  aria-hidden="true"
+  className="mx-4 inline-block text-foreground/25 md:mx-6"
+>
+  ✦
+</span>
+          </span>
+        ))}
       </div>
+    ))}
+  </div>
+</div>
     </section>
   );
 }

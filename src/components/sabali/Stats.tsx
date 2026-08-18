@@ -26,15 +26,25 @@ export function Stats() {
           <p className="eyebrow mb-16">By the numbers</p>
         </Reveal>
 
-        <div className="grid gap-x-10 gap-y-16 md:grid-cols-2 xl:grid-cols-4">
+        <div className="grid grid-cols-2 gap-x-5 gap-y-12 md:gap-x-10 md:gap-y-16 xl:grid-cols-4">
           {stats.map((s, i) => (
             <Reveal key={s.label} delay={i * 110}>
-              <div className="border-t border-border pt-6">
-                <p className="display text-[clamp(4rem,9vw,9.5rem)]">
-                  <Counter to={s.value} suffix={s.suffix} display={s.display} />
+              <div className="border-t border-border pt-5 md:pt-6">
+                <p className="display text-[clamp(2.8rem,9vw,9.5rem)] leading-none">
+                  <Counter
+                    to={s.value}
+                    suffix={s.suffix}
+                    display={s.display}
+                  />
                 </p>
-                <p className="display mt-4 text-2xl tracking-[0.06em]">{s.label}</p>
-                <p className="mt-2 text-sm text-muted-foreground">{s.note}</p>
+
+                <p className="display mt-3 text-xl tracking-[0.04em] md:mt-4 md:text-2xl">
+                  {s.label}
+                </p>
+
+                <p className="mt-2 text-xs leading-relaxed text-muted-foreground md:text-sm">
+                  {s.note}
+                </p>
               </div>
             </Reveal>
           ))}

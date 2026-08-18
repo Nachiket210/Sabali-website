@@ -27,6 +27,7 @@ import captive1 from "@/assets/captive.jpg";
 import anupam1 from "@/assets/anupam.jpg";
 import sachi1 from "@/assets/sachi.jpg";
 import tej1 from "@/assets/tej.jpg";
+import bandmob from "@/assets/3.png";
 
 export const photos = {
   bandPortrait: bandPortrait.url,
@@ -47,6 +48,7 @@ export const photos = {
   tej: tej.url,
   captive: captive.url,
   anupam: anupam.url,
+ bandmob,
 };
 
 export const contact = {
