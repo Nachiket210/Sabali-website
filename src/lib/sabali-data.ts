@@ -57,7 +57,7 @@ export const contact = {
   phoneSecondary: "+91 8087404099",
   whatsapp: "919082088736",
   instagram: "https://www.instagram.com/sabalitheband/",
-  youtube: "https://www.youtube.com/@sabalitheband",
+  youtube: "https://youtu.be/96_6uh6l-JA?si=2goIUohoGxPiIHsa",
   facebook: "https://www.facebook.com/sabalitheband",
   spotify: "https://open.spotify.com/search/Sabali%20The%20Band",
 };
