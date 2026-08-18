@@ -39,7 +39,7 @@ export function About() {
             <Reveal>
               <div className="overflow-hidden">
                 <img
-                  src="./src/assets/1.jpeg"
+                  src={photos.heroBand}
                   alt="Sabali — The Band group portrait in black and white"
                   loading="lazy"
                   className="w-full object-cover"
