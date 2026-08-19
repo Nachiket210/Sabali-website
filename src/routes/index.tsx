@@ -60,7 +60,7 @@ export const Route = createFileRoute("/")({
       },
       {
         property: "og:url",
-        content: "https://sabali.in/",
+        content: "https://www.sabali.in/",
       },
       {
         property: "og:site_name",
@@ -85,7 +85,7 @@ export const Route = createFileRoute("/")({
     links: [
       {
         rel: "canonical",
-        href: "https://sabali.in/",
+        href: "https://www.sabali.in/",
       },
     ],
   }),
