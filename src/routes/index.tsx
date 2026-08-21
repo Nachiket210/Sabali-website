@@ -87,6 +87,11 @@ export const Route = createFileRoute("/")({
         rel: "canonical",
         href: "https://www.sabali.in/",
       },
+      {
+         rel: "icon",
+         href: "/favicon.PNG",
+         type: "image/x-icon",
+},
     ],
   }),
   component: Index,
